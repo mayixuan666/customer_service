@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="E:\AI Agent\customer_service" />
+              <option name="provider" value="claude" />
+              <option name="cwd" value="E:\AI Agent\customer_service" />
+              <option name="model" value="claude-sonnet-5" />
+              <option name="permissionMode" value="bypassPermissions" />
+              <option name="claudeSupplierId" value="__local_settings_json__" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="11918632-d562-41a8-a7d5-ba5efce31079" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
